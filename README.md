@@ -166,6 +166,7 @@ A curated list of awesome CAE frameworks, libraries, and software from a full CA
 | [Simright Converter](https://www.simright.com/apps/simright-converter) | Web | Commercial | Web-based tool for converting CAE models between different formats. |
 | [YJExchanger](https://www.simversus.com/solutions/yjexchanger) | SDK | Commercial | Commercialized mesh format and CAE/CFD result format conversion components, support Abaqus .inp .odb / Ansys .cdb .rst / Fluent .cas .dat .cas.h5 .dat.h5 .msh  / LS-DYNA .k .d3plot / Ensight .case (StarCCM+) / Nastran .bdf .op2 / Tecplot .dat .plt / VTK .vtk .vtu .vtp |
 | [HOOPS Access(CEETRON Access)](https://docs.techsoft3d.com/hoops/access/index.html) | SDK | Commercial | HOOPS Access from Tech Soft 3D is a toolkit designed to offer a comprehensive mechanism for accessing data from model and solution result files of various key commercial finite element analysis (FEA) software systems utilized in mechanical computer-aided engineering (MCAE) and computational fluid dynamics (CFD). |
+| [ReMynd](https://remyndai.com) | - | - | Local photographic memory for your Mac and your AI agents. |
 ---
 
 # Editors and Plugins
