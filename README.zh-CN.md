@@ -146,7 +146,7 @@
 | [AgentFEM](https://github.com/haoming-luo/agentfem) | Python | 开源 | 面向结构与热分析的 AI 原生有限元平台，提供 Python、CLI 及 MCP 接入方式，支持 AI 辅助仿真、参数化研究与训练数据生成。 |
 | [NovaSolver Studio](https://github.com/novasolver/novasolver-studio) | Python | 开源 | 带 MCP 服务器的 Windows 桌面 CAE 软件：AI 助手可导入 STEP/STL 零件、按面设置载荷，求解结构/热 FEM（内置求解器或 CalculiX）和 CFD（OpenFOAM），并在给出已验证结果前检查网格收敛。 |
 | [MatterSeek](https://www.yuyaomatterseek.net/) | Web | 商业 | 面向无机材料性能预测与反向设计。针对重点候选材料，平台可按需调用密度泛函理论（DFT）、相场和有限元仿真工具进行进一步验证。 |
-| [CalcBasis](https://github.com/CalcBasis/calcbasis) | Python | 开源 | 面向 AI Agent 和工程师的开源工程计算引擎与远程 MCP 服务器，覆盖螺纹紧固件、焊接、管道、压力容器与换热器、钢结构和荷载，并提供单位校验、适用范围检查和标准引用。 |
+| [CalcBasis](https://github.com/CalcBasis/calcbasis) | Python | 开源 | 面向 AI Agent 和工程师的开源核心工程计算引擎与远程 MCP 服务器，提供 6,600+ 项计算，覆盖机械、过程设备和结构工程，并提供单位校验、适用范围检查和来源引用。 |
 
 ---
 
