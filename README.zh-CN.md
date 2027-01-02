@@ -24,6 +24,7 @@
 | [cadmium](https://github.com/jay3sh/cadmium) | Python | 开源 | Cadmium 是一个用于实体建模的Python库，允许创建原始形状、应用CSG操作，并执行仿射变换，如平移和旋转。 |
 | [CadQuery](https://github.com/CadQuery/cadquery) | Python | 开源 | CadQuery 是一个易于使用的Python模块，用于创建参数化3D CAD模型，相较于OpenSCAD，它具有强大的CAD内核、先进的建模能力、高效的脚本编写能力，并支持高质量格式如STEP和DXF，适合集成到服务器和科学应用中。 |
 | [Build123d](https://build123d.readthedocs.io/) | Python | 开源 | Build123d 可以被认为是 [CadQuery](https://github.com/CadQuery/cadquery) 的进化版。它是一个基于Python的高级CAD框架，利用Open Cascade内核进行直观的2D/3D BREP建模，方便复杂设计的多样制造需求，且通过更灵活强大的脚本环境与主流CAD软件无缝集成。 |
+| [Arc](https://github.com/Archee-Studio/arc) | Rust | 开源 | Arc 是一种用于描述机械零件和装配的文本语言。一个文件包含形状、配合、材料以及零件必须满足的规则；编译器进行检查，并输出二维图纸（PDF、DXF、DWG）、STEP、STL 和零件清单。目前处于早期阶段。 |
 | [oce](https://github.com/tpaviot/oce) | C++ | 开源 | OCE（Open Cascade Community Edition）是Open Cascade 3D C++建模库的一个分支，收集了来自OCC社区的补丁、变更和改进，官方文档和源码可在Open Cascade Development网站上获取。 |
 | [OpenJSCAD](https://github.com/jscad/OpenJSCAD.org) | Javascript | 开源 | JSCAD 是一组模块化的、基于浏览器和命令行的开源工具，用于使用JavaScript代码创建参数化的2D和3D设计。它为生成3D模型提供了一种快速、精确且可重复的方法，特别适用于3D打印应用。 |
 | [pythonocc](https://github.com/tpaviot/pythonocc) | Python | 开源 | pythonocc 是一个基于OpenCascade技术建模内核的Python库，提供用于CAD、PDM、PLM和BIM开发的3D建模和数据交换功能，支持全面访问OpenCascade的C++类，在各种Python GUI框架、网页浏览器和Jupyter笔记本中进行3D可视化，并支持常见的数据交换格式如IGES、STEP、STL、PLY、OBJ和GLTF。 |
